@@ -1,0 +1,6 @@
+{
+  "name": "HD Download Hub",
+  "description": "Curated hub to search, preview, and directly download HD wallpapers, documents, motion assets, and design files.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
